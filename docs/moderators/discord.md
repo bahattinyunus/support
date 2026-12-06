@@ -1,3 +1,0 @@
-# Moderating Discord
-
-Coming soon! :)
